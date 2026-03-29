@@ -1,0 +1,146 @@
+h1 {
+    font-size: 50px;
+    margin: auto;
+    text-align: center;
+}
+
+body {
+    background-color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+
+div#hud {
+    display: inline-block;
+    /* background-color: red; */
+    width: 100vw;
+    /* position: fixed;
+    top: 0;
+    left: 0; */
+    margin-left: 50px;
+}
+
+div#hud>* {
+    margin: 10px
+}
+
+#items {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* max-width: 500px; */
+    /* margin: 0 auto; */
+    color: white;
+    /* align-items: center; */
+    /* max-width: auto; */
+    width: 100%;
+    max-height: auto;
+    /* justify-content: center; */
+    /* top: 50%;
+    left: 50%; */
+    padding: 20px;
+    /* grid-template-columns: auto auto auto; */
+    /* background-color: dodgerblue; */
+}
+
+
+#items>div {
+    background-color: red;
+    width: max-content;
+    /* height: max-content; */
+    /* padding: 3vw; */
+    /* margin: 5vw; */
+
+
+
+    background-color: #482e6a;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+#items>div>img {
+    /* background-color: red; */
+    /* width: 20vw; */
+    /* height: max-content; */
+    /* padding: 3vw; */
+    /* margin: 5vw; */
+
+
+
+    /* width: auto; */
+    height: auto;
+    aspect-ratio: 1;
+    filter: drop-shadow(0 0 20px white);
+}
+
+
+#items>div>img:hover {
+    filter: drop-shadow(0 0 5px white);
+}
+
+
+/* #items>div>images[width=""] {} */
+
+ul {
+    display: inline-block;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: inline-block;
+}
+
+button {
+    display: inline-block;
+    background-color: WHITE;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+button:hover {
+    box-shadow: 0 0 15px black;
+    transform: scale(1.1);
+    background-color: lime;
+}
+
+button:active {
+    box-shadow: 0 0 5px black;
+    transform: scale(1);
+}
+
+div.card {
+    max-width: 15vw;
+    min-width: 15vw;
+}
+
+div.card p {
+    font-size: 20px;
+}
+
+label {
+    font-size: 30px;
+}
+
+input[type="search"] {
+    min-height: 3em;
+    border-radius: 20px;
+}
+
+#searchButton {
+    background-color: red;
+}
